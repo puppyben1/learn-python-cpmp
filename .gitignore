@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.vscode/
+.trae/
+
+# Backend (Java/Maven)
+backend/target/
+
+# Frontend (Node)
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive
+backend/src/main/resources/keys/private.pem
+backend/src/main/resources/keys/public.pem
